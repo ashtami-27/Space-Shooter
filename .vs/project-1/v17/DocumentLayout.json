@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\atalj\\Desktop\\project-1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|c:\\users\\atalj\\desktop\\project-1\\assets\\script\\powerup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\powerup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|C:\\Users\\atalj\\Desktop\\project-1\\assets\\script\\laser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\laser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|C:\\Users\\atalj\\Desktop\\project-1\\assets\\script\\spawnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\spawnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|C:\\Users\\atalj\\Desktop\\project-1\\assets\\script\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|C:\\Users\\atalj\\Desktop\\project-1\\assets\\script\\uicomponents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\uicomponents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|C:\\Users\\atalj\\Desktop\\project-1\\assets\\script\\reload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\reload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|C:\\Users\\atalj\\Desktop\\project-1\\assets\\script\\mainmenu\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\mainmenu\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|C:\\Users\\atalj\\Desktop\\project-1\\assets\\script\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|C:\\Users\\atalj\\Desktop\\project-1\\assets\\script\\asteroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\asteroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|C:\\Users\\atalj\\Desktop\\project-1\\assets\\script\\explosion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485277B8-4CD4-4168-43D3-CC4CEF86FE64}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\explosion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Explosion.cs",
+              "DocumentMoniker": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\Explosion.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Explosion.cs",
+              "ToolTip": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\Explosion.cs",
+              "RelativeToolTip": "Assets\\Script\\Explosion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T17:10:15.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Asteroid.cs",
+              "DocumentMoniker": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\Asteroid.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Asteroid.cs",
+              "ToolTip": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\Asteroid.cs",
+              "RelativeToolTip": "Assets\\Script\\Asteroid.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:46:38.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MAINMENU.cs",
+              "DocumentMoniker": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\MAINMENU\\MAINMENU.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\MAINMENU\\MAINMENU.cs",
+              "ToolTip": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\MAINMENU\\MAINMENU.cs",
+              "RelativeToolTip": "Assets\\Script\\MAINMENU\\MAINMENU.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:59:14.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Reload.cs",
+              "DocumentMoniker": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\Reload.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Reload.cs",
+              "ToolTip": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\Reload.cs",
+              "RelativeToolTip": "Assets\\Script\\Reload.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:20:00.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UIcomponents.cs",
+              "DocumentMoniker": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\UIcomponents.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\UIcomponents.cs",
+              "ToolTip": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\UIcomponents.cs",
+              "RelativeToolTip": "Assets\\Script\\UIcomponents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T16:48:02.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Player.cs",
+              "ToolTip": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\Player.cs",
+              "RelativeToolTip": "Assets\\Script\\Player.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwDYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:08:34.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "POWERUP.cs",
+              "DocumentMoniker": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\POWERUP.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\POWERUP.cs",
+              "ToolTip": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\POWERUP.cs",
+              "RelativeToolTip": "Assets\\Script\\POWERUP.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T18:59:00.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SpawnManager.cs",
+              "DocumentMoniker": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\SpawnManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SpawnManager.cs",
+              "ToolTip": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\SpawnManager.cs",
+              "RelativeToolTip": "Assets\\Script\\SpawnManager.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T17:09:04.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Laser.cs",
+              "DocumentMoniker": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\Laser.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Laser.cs",
+              "ToolTip": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\Laser.cs",
+              "RelativeToolTip": "Assets\\Script\\Laser.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:08:27.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Enemy.cs",
+              "ToolTip": "C:\\Users\\atalj\\Desktop\\project-1\\Assets\\Script\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Script\\Enemy.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwC8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:06:34.528Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
